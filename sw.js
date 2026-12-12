@@ -1,5 +1,5 @@
 // App shell offline cache; channels.json always fresh from network when online.
-const V = 'tv-v2';
+const V = 'tv-v3';
 const SHELL = ['./', 'index.html', 'vendor/hls.min.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-180.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL))); self.skipWaiting(); });
 self.addEventListener('activate', e => {

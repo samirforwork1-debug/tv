@@ -173,7 +173,8 @@ def main():
         names.add(key)
         chans.append({"name": name, "cat": cat, "logo": c["logo"] or logos.get(c["id"], ""), "url": c["url"], "q": quality, **({"p": 1} if good == 2 else {})})
     order = [n for n, _ in CATS] + ["Разное"]
-    chans.sort(key=lambda c: (order.index(c["cat"]), c["name"].lower()))
+    top = lambda c: 0 if re.search(r"nick|spongebob|pbs kids", c["name"], re.I) else 1  # Nickelodeon first
+    chans.sort(key=lambda c: (order.index(c["cat"]), top(c), c["name"].lower()))
     json.dump({"cats": [n for n in order if any(c["cat"] == n for c in chans)], "channels": chans},
               open(sys.argv[1] if len(sys.argv) > 1 else "channels.json", "w"), ensure_ascii=False, indent=0)
     print("working", len(chans), "via proxy", sum(1 for c in chans if c.get("p")), file=sys.stderr)
