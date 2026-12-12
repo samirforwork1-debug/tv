@@ -9,6 +9,10 @@ from concurrent.futures import ThreadPoolExecutor
 SOURCES = ["https://iptv-org.github.io/iptv/countries/ru.m3u",
            "https://iptv-org.github.io/iptv/languages/rus.m3u"]
 API = "https://iptv-org.github.io/api/channels.json"
+STREAMS = "https://iptv-org.github.io/api/streams.json"
+# free legal kids channels (FAST services), English
+KIDS_EN = "Мультики на английском"
+LEGIT_FAST = r"jmp2\.uk/plu-|pbskids\.org|amagi\.tv|brightcove|mjh\.nz|getpublica|moonbug|wurl|samsung|rakuten"
 UA = "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
 ORIGIN = "https://samirforwork1-debug.github.io"
 CTX = ssl.create_default_context()
@@ -17,6 +21,7 @@ CATS = [  # (Russian name, iptv-org categories) in display order
     ("Основные", ["general"]),
     ("Новости", ["news", "business", "weather", "legislative"]),
     ("Мультики", ["kids", "animation", "family"]),
+    (KIDS_EN, []),
     ("Кино", ["movies", "classic"]),
     ("Сериалы", ["series"]),
     ("Спорт", ["sports", "outdoor", "auto"]),
@@ -104,6 +109,18 @@ def main():
             if c["url"] not in seen:
                 seen.add(c["url"])
                 raw.append(c)
+    for st in json.load(urllib.request.urlopen(STREAMS, timeout=60)):
+        info = api.get(st.get("channel") or "", {})
+        if set(info.get("categories", [])) & {"kids", "animation"} and re.search(LEGIT_FAST, st["url"]) \
+                and st["url"] not in seen and info.get("country") not in ("RU",):
+            seen.add(st["url"])
+            raw.append({"name": info["name"], "id": info["id"], "logo": "", "group": "", "url": st["url"], "kids_en": True})
+    logos = {}
+    try:
+        for l in json.load(urllib.request.urlopen("https://iptv-org.github.io/api/logos.json", timeout=60)):
+            logos.setdefault(l["channel"], l["url"])
+    except Exception:
+        pass
     print("candidates", len(raw), file=sys.stderr)
     with ThreadPoolExecutor(64) as ex:
         ok = list(ex.map(lambda c: playable(c["url"]), raw))
@@ -120,10 +137,15 @@ def main():
         cat = next((CAT_OF[k] for k in info.get("categories", []) if k in CAT_OF), None) \
             or GROUP_OF.get(c["group"].split(";")[0], "Разное")
         key = name.lower()
+        if c.get("kids_en"):
+            cat, name = KIDS_EN, clean_name(c["name"])
+            if re.search(r"PBS Kids \w|ABC Entertains", name):
+                continue
+            key = name.lower()
         if key in names:  # keep one stream per name
             continue
         names.add(key)
-        chans.append({"name": name, "cat": cat, "logo": c["logo"], "url": c["url"], "q": quality})
+        chans.append({"name": name, "cat": cat, "logo": c["logo"] or logos.get(c["id"], ""), "url": c["url"], "q": quality})
     order = [n for n, _ in CATS] + ["Разное"]
     chans.sort(key=lambda c: (order.index(c["cat"]), c["name"].lower()))
     json.dump({"cats": [n for n in order if any(c["cat"] == n for c in chans)], "channels": chans},
