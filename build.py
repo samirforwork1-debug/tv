@@ -16,6 +16,23 @@ LEGIT_FAST = r"jmp2\.uk/plu-|pbskids\.org|amagi\.tv|brightcove|mjh\.nz|getpublic
 UA = "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
 ORIGIN = "https://samirforwork1-debug.github.io"
 CTX = ssl.create_default_context()
+import os
+PROXY = "https://tv-proxy.samirforwork1.workers.dev/p"
+_kf = os.path.join(os.path.dirname(os.path.abspath(__file__)), "worker", "check_key.txt")
+CHECK_KEY = os.environ.get("CHECK_KEY") or (open(_kf).read().strip() if os.path.exists(_kf) else "")
+
+
+def via_proxy(url):
+    return PROXY + "?k=" + CHECK_KEY + "&u=" + urllib.parse.quote(url, safe="")
+
+
+def check(url):
+    """0 = dead, 1 = plays directly, 2 = plays through the proxy"""
+    if playable(url):
+        return 1
+    if CHECK_KEY and playable(via_proxy(url)):
+        return 2
+    return 0
 
 CATS = [  # (Russian name, iptv-org categories) in display order
     ("Основные", ["general"]),
@@ -123,9 +140,9 @@ def main():
         pass
     print("candidates", len(raw), file=sys.stderr)
     with ThreadPoolExecutor(64) as ex:
-        ok = list(ex.map(lambda c: playable(c["url"]), raw))
+        ok = list(ex.map(lambda c: check(c["url"]), raw))
     chans, names = [], set()
-    for c, good in zip(raw, ok):
+    for c, good in sorted(zip(raw, ok), key=lambda x: x[1] != 1):  # direct streams win over proxied
         if not good:
             continue
         info = api.get(c["id"], {})
@@ -137,6 +154,9 @@ def main():
         cat = next((CAT_OF[k] for k in info.get("categories", []) if k in CAT_OF), None) \
             or GROUP_OF.get(c["group"].split(";")[0], "Разное")
         key = name.lower()
+        # paid premium brands are only allowed from official free services (kids_en list)
+        if not c.get("kids_en") and re.search(r"disney|cartoon ?network|cartoonito|boomerang|nickelodeon|nick jr|tv1000|viasat|hbo|amedia", c["name"], re.I):
+            continue
         if c.get("kids_en"):
             cat, name = KIDS_EN, clean_name(c["name"])
             if re.search(r"PBS Kids \w|ABC Entertains", name):
@@ -145,12 +165,12 @@ def main():
         if key in names:  # keep one stream per name
             continue
         names.add(key)
-        chans.append({"name": name, "cat": cat, "logo": c["logo"] or logos.get(c["id"], ""), "url": c["url"], "q": quality})
+        chans.append({"name": name, "cat": cat, "logo": c["logo"] or logos.get(c["id"], ""), "url": c["url"], "q": quality, **({"p": 1} if good == 2 else {})})
     order = [n for n, _ in CATS] + ["Разное"]
     chans.sort(key=lambda c: (order.index(c["cat"]), c["name"].lower()))
     json.dump({"cats": [n for n in order if any(c["cat"] == n for c in chans)], "channels": chans},
               open(sys.argv[1] if len(sys.argv) > 1 else "channels.json", "w"), ensure_ascii=False, indent=0)
-    print("working", len(chans), file=sys.stderr)
+    print("working", len(chans), "via proxy", sum(1 for c in chans if c.get("p")), file=sys.stderr)
     from collections import Counter
     print(Counter(c["cat"] for c in chans), file=sys.stderr)
 

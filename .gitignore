@@ -3,3 +3,7 @@ server.log
 __pycache__/
 channels.new.json
 .github/
+worker/secret.txt
+worker/check_key.txt
+worker/node_modules/
+worker/.wrangler/
