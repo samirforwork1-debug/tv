@@ -71,7 +71,8 @@
 "cat": "Основные",
 "logo": "https://i.imgur.com/SqyXtgK.png",
 "url": "https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8",
-"q": "1080"
+"q": "1080",
+"p": 1
 },
 {
 "name": "KTK HD",
@@ -277,6 +278,13 @@
 "q": "576"
 },
 {
+"name": "Конгресс ТВ",
+"cat": "Основные",
+"logo": "https://tvcongress.ru/bitrix/templates/mbntheme/img/logo_tvc.svg",
+"url": "https://live-3.otcnet.ru/congresstv/index.m3u8",
+"q": "1080"
+},
+{
 "name": "Кубань 24",
 "cat": "Основные",
 "logo": "https://i.imgur.com/atzrXcz.png",
@@ -397,7 +405,8 @@
 "cat": "Основные",
 "logo": "https://i.imgur.com/N0Zn4zU.png",
 "url": "https://osir.mediacdn.ru/cdn/osetia/playlist.m3u8",
-"q": "1080"
+"q": "1080",
+"p": 1
 },
 {
 "name": "ОСН ТВ",
@@ -413,6 +422,13 @@
 "logo": "https://i.imgur.com/RUSX0rX.png",
 "url": "https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8",
 "q": "1080"
+},
+{
+"name": "Первый Крымский",
+"cat": "Основные",
+"logo": "https://i.imgur.com/i6hg7QG.png",
+"url": "https://live1.1tvcrimea.ru/1tvcrimea.m3u8",
+"q": "720"
 },
 {
 "name": "Пятый International",
@@ -599,6 +615,13 @@
 "q": "1080"
 },
 {
+"name": "RT Balkan",
+"cat": "Новости",
+"logo": "https://pbs.twimg.com/media/FiHmjBrWIBsN41d.jpg",
+"url": "https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8",
+"q": "1080"
+},
+{
 "name": "Астрахань 24",
 "cat": "Новости",
 "logo": "https://i.imgur.com/9WcnjQN.png",
@@ -632,6 +655,14 @@
 "logo": "https://i.imgur.com/z2mxf3E.png",
 "url": "https://video.govoritmoskva.ru/rufm/index.m3u8",
 "q": "720"
+},
+{
+"name": "Дума ТВ",
+"cat": "Новости",
+"logo": "https://i.imgur.com/JvlO3PU.png",
+"url": "http://185.23.80.23:8080/DumaTV/index.m3u8",
+"q": "720",
+"p": 1
 },
 {
 "name": "Известия",
@@ -716,6 +747,14 @@
 "q": "720"
 },
 {
+"name": "РБК-ТВ",
+"cat": "Новости",
+"logo": "https://i.imgur.com/CwhmJby.png",
+"url": "http://online-video.rbc.ru/online2/rbctv.m3u8",
+"q": "1080",
+"p": 1
+},
+{
 "name": "Россия-24",
 "cat": "Новости",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png",
@@ -729,13 +768,6 @@
 "url": "http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8",
 "q": "720",
 "p": 1
-},
-{
-"name": "ANTENNA Для всей семьи",
-"cat": "Мультики",
-"logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/dlya-semi/picon.png",
-"url": "https://live.antenna-tv.com/dlya-semi/index.m3u8",
-"q": ""
 },
 {
 "name": "Baby Time",
@@ -829,67 +861,11 @@
 "p": 1
 },
 {
-"name": "Avatar",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/2ijwlnR.png",
-"url": "https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Avatar: A lenda de Aang",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/6759eeb1bd523200083b4f29/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Avatar: La Leyenda de Aang",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/6759ee82bd523200083b4f0f/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-6759ee82bd523200083b4f0f.m3u8",
-"q": "",
-"p": 1
-},
-{
 "name": "Baby Shark TV",
 "cat": "Мультики на английском",
 "logo": "https://i.imgur.com/SbBKr8L.png",
 "url": "https://newidco-babysharktv-1-eu.rakuten.wurl.tv/playlist.m3u8",
 "q": ""
-},
-{
-"name": "Bob Esponja",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/nmZ2nId.png",
-"url": "https://jmp2.uk/plu-5f1aca0b4e448e00075e7c5e.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Bob Esponja Calca Quadrada",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/62545c0b002f4b0007688b61/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Bob Esponja Pantalones Cuadrados",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/6254598f5083f800076d8563/colorLogoPNG_1781042617821.png",
-"url": "https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Bob l'eponge",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/ITwU1yZ.png",
-"url": "https://jmp2.uk/plu-66588931a3865300085ca800.m3u8",
-"q": "",
-"p": 1
 },
 {
 "name": "Brat TV",
@@ -899,42 +875,10 @@
 "q": ""
 },
 {
-"name": "Comedy Central South Park",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/7GKO6Fp.png",
-"url": "https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Crunchyroll",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/2FlIQUO.png",
-"url": "https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Detective Conan",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/62f3e8ad2a8e8000077b013d/colorLogoPNG.png?w=512",
-"url": "https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8",
-"q": "",
-"p": 1
-},
-{
 "name": "Dora TV",
 "cat": "Мультики на английском",
 "logo": "https://i.imgur.com/zJuSbmU.png",
 "url": "https://jmp2.uk/plu-62e951258a26d40007b3034c.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Drake & Josh",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/65a67c494a10d800085cab06/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-65a67c494a10d800085cab06.m3u8",
 "q": "",
 "p": 1
 },
@@ -951,22 +895,6 @@
 "cat": "Мультики на английском",
 "logo": "https://i.imgur.com/evzfe9C.png",
 "url": "https://jmp2.uk/plu-677f927554f43dad4b3258aa.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Hey Arnold!",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/66c79221b1a34600087e264d/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-66c79221b1a34600087e264d.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Inazuma Eleven",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/pLv0T3D.png",
-"url": "https://jmp2.uk/plu-632c6df43d2bc5000751f621.m3u8",
 "q": "",
 "p": 1
 },
@@ -993,14 +921,6 @@
 "q": ""
 },
 {
-"name": "Las Tortugas Ninja",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/urJdNc9.png",
-"url": "https://jmp2.uk/plu-63dd5d7a4e83e700088fbca8.m3u8",
-"q": "",
-"p": 1
-},
-{
 "name": "LEGO Kids TV",
 "cat": "Мультики на английском",
 "logo": "https://i.imgur.com/tMfEsVr.png",
@@ -1025,50 +945,11 @@
 "p": 1
 },
 {
-"name": "Mr Bean Animated",
-"cat": "Мультики на английском",
-"logo": "https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png",
-"url": "https://amg00627-amg00627c28-rakuten-uk-3984.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanukcc-rakutenuk/playlist.m3u8",
-"q": ""
-},
-{
 "name": "Mr Bean Live Action",
 "cat": "Мультики на английском",
 "logo": "https://d2yv6y0n3qsl5c.cloudfront.net/MBEANP/MrBeanLiveAction-LG_LOGO_800x200.png",
 "url": "https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8",
 "q": ""
-},
-{
-"name": "Naruto",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/M8X3Kvc.png",
-"url": "https://jmp2.uk/plu-5f6df5a173d7340007c559f7.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Naruto en espanol",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/hG8F0RY.png",
-"url": "https://jmp2.uk/plu-5ee92e72fb286e0007285fec.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Naruto Shippuden",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/64c92fea3c3344000869e8a9/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-64c92f965580090008084968.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Nick Jr. Club",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/67f3eb1c443f0671bc03ece8/colorLogoPNG_1748329104247.png",
-"url": "https://jmp2.uk/plu-67f3eb1c443f0671bc03ece8.m3u8",
-"q": "",
-"p": 1
 },
 {
 "name": "Nick Jr. Pluto TV",
@@ -1079,58 +960,10 @@
 "p": 1
 },
 {
-"name": "Nickelodeon Clasico",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/5ddd7c348520b40009c347e2/colorLogoPNG_1750157294622.png",
-"url": "https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Nickelodeon Classico",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/5f12151794c1800007a8ae63/colorLogoPNG_1750157164414.png",
-"url": "https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Nickelodeon Classics",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/67f3eb800a1beb98767ca748/colorLogoPNG_1749200817646.png",
-"url": "https://jmp2.uk/plu-67f3eb800a1beb98767ca748.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Nickelodeon en espanol",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/5d8d08395f39465da6fb3ec4/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8",
-"q": "",
-"p": 1
-},
-{
 "name": "Nickelodeon Pluto TV",
 "cat": "Мультики на английском",
 "logo": "https://images.pluto.tv/channels/5ca673e0d0bd6c2689c94ce3/colorLogoPNG.png",
 "url": "https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Nickelodeon Teen",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/colorLogoPNG_1767888207915.png",
-"url": "https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Nickelodeon Toons",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoPNG_1767888119852.png",
-"url": "https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8",
 "q": "",
 "p": 1
 },
@@ -1150,37 +983,6 @@
 "q": ""
 },
 {
-"name": "O Reino Infantil",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/qoVxc13.png",
-"url": "https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Oggy e as Baratas Tontas",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/63221bafdc6e110007b50270/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-63221bafdc6e110007b50270.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "One Piece",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/XsvbAWR.png",
-"url": "https://jmp2.uk/plu-624b1c8d4321e200073ee421.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "PBS Kids",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/fg8c9WK.png",
-"url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8",
-"q": ""
-},
-{
 "name": "Peppa Pig",
 "cat": "Мультики на английском",
 "logo": "https://images.pluto.tv/channels/5d14fb6c84dd37df3b4290c5/colorLogoPNG_1730733871298.png",
@@ -1189,186 +991,10 @@
 "p": 1
 },
 {
-"name": "Pluto TV Adult Animation",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/67f68bd2135aeda9ddf0ef54/colorLogoPNG_1746816413112.png",
-"url": "https://jmp2.uk/plu-67f68bd2135aeda9ddf0ef54.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Pluto TV Animation",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/HT0hv7F.png",
-"url": "https://jmp2.uk/plu-612f761008a9e50007984ba0.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Pluto TV Anime",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1777595293242.png",
-"url": "https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Pluto TV Anime Acao",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/d8PpfB3.png",
-"url": "https://jmp2.uk/plu-604b79c558393100078faeef.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Pluto TV Anime Movies",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/67ed8f7e443f0671bc2b2368/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-67ed8f7e443f0671bc2b2368.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Pluto TV Junior",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/7sApMZS.png",
-"url": "https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Pluto TV Juniorklubben",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/61c09a78bd194c0008decc28/colorLogoPNG_1748329348443.png",
-"url": "https://jmp2.uk/plu-61c09a78bd194c0008decc28.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Pluto TV Kids",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/yVSLWy5.png",
-"url": "https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Pluto TV Kids Classics",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoPNG_1750147033956.png",
-"url": "https://jmp2.uk/plu-609e7e423e9173000706a681.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Pluto TV Kids Club",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/66c8cae7fed35b0008580ec0/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Pluto TV Klassiske tegnefilm",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/67f508992ebe80e2929b5c98/colorLogoPNG_1748955041610.png",
-"url": "https://jmp2.uk/plu-67f508992ebe80e2929b5c98.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Pluto TV Klassiske tegnefilmer",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/67f508f68ddd60c57dc44766/colorLogoPNG_1748955225113.png",
-"url": "https://jmp2.uk/plu-67f508f68ddd60c57dc44766.m3u8",
-"q": "",
-"p": 1
-},
-{
 "name": "Pluto TV Retro Kid",
 "cat": "Мультики на английском",
 "logo": "https://images.pluto.tv/channels/6408b41b83f58900081d91ad/colorLogoPNG.png",
 "url": "https://jmp2.uk/plu-6408b41b83f58900081d91ad.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Pluto TV Retro Toons",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/YUQL0ki.png",
-"url": "https://jmp2.uk/plu-611e6a9b4bb5790007a6f0f8.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Pluto TV Star Trek: Animation",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/69492467ae33e24d916e56cf/colorLogoPNG_1770896970638.png",
-"url": "https://jmp2.uk/plu-69492467ae33e24d916e56cf.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Pluto TV Super Kids",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/652557d93fd33c000802f995/colorLogoPNG_1733440546104.png",
-"url": "https://jmp2.uk/plu-652557d93fd33c000802f995.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Pluto TV Tecknade klassiker",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/67f5095a3481170e6843d95d/colorLogoPNG_1748955339418.png",
-"url": "https://jmp2.uk/plu-67f5095a3481170e6843d95d.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Pluto TV Tecknat",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/61c0b6f028e94c000782684a/colorLogoPNG_1749627909756.png",
-"url": "https://jmp2.uk/plu-61c0b6f028e94c000782684a.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Pluto TV Teen",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/lNJ5p5e.png",
-"url": "https://jmp2.uk/plu-63eb944dc111bc0008fe7021.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Pluto TV Tegnefilm",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/61c09938e0d3a700072b68b1/colorLogoPNG_1749627293329.png",
-"url": "https://jmp2.uk/plu-61c09938e0d3a700072b68b1.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Pluto TV Toons",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/6880aa28164eb4890282e803/colorLogoPNG_1760522020317.png",
-"url": "https://jmp2.uk/plu-5f8eba14a4ffb8000764e950.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Pluto TV Ungdomsserier",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/67f3fb1cdea1c5e0d588ac1b/colorLogoPNG_1748270797322.png",
-"url": "https://jmp2.uk/plu-67f3fb1cdea1c5e0d588ac1b.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Rugrats",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/l5XmvM1.png",
-"url": "https://jmp2.uk/plu-5ea7215005d66d0007e8128a.m3u8",
 "q": "",
 "p": 1
 },
@@ -1402,122 +1028,10 @@
 "p": 1
 },
 {
-"name": "South Park Armageddon",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/660bff28516d260008479e23/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-660bff28516d260008479e23.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "South Park En Francais",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/62bdb919d36cbd0007e6ab8a/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-62bdb919d36cbd0007e6ab8a.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "South Park Rockin' Out",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/664f132c8ea5560008ce4d86/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-664f132c8ea5560008ce4d86.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "South Park Version Original",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/63d7a8e5a9957100086bfc23/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-63d7a8e5a9957100086bfc23.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "South Park: Butters Collection",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/646b14a0e94c3800082a8d3a/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-646b14a0e94c3800082a8d3a.m3u8",
-"q": "",
-"p": 1
-},
-{
 "name": "South Park: Cartman Collection",
 "cat": "Мультики на английском",
 "logo": "https://images.pluto.tv/channels/65df4934f7f0af0008c32545/colorLogoPNG.png",
 "url": "https://jmp2.uk/plu-65df4934f7f0af0008c32545.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "South Park: Colecao Cartman",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/65df71008b24c80008f04281/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-65df71008b24c80008f04281.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "South Park: Colecao Kenny",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/65df704366eec8000898e32f/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-65df704366eec8000898e32f.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "South Park: Colecao Kyle",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/65df713dec9fda0008b7a81d/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-65df713dec9fda0008b7a81d.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "South Park: Colecao Stan",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/65df70b0f7f0af0008c3b316/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "South Park: Coleccion Cartman",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/65df731cec9fda0008b7aa8d/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-65df731cec9fda0008b7aa8d.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "South Park: Coleccion Kenny",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/65df7272ec9fda0008b7a970/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-65df7272ec9fda0008b7a970.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "South Park: Coleccion Kyle",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/65df73520d4561000817c29b/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-65df73520d4561000817c29b.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "South Park: Coleccion Stan",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/65df72db18036500081a8292/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-65df72db18036500081a8292.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "South Park: Into the Stars",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/664f0eaa8ce31100088036bd/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-664f0eaa8ce31100088036bd.m3u8",
 "q": "",
 "p": 1
 },
@@ -1538,14 +1052,6 @@
 "p": 1
 },
 {
-"name": "South Park: Original Version",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/646b150a15939400089e2702/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-646b150a15939400089e2702.m3u8",
-"q": "",
-"p": 1
-},
-{
 "name": "South Park: Stan Collection",
 "cat": "Мультики на английском",
 "logo": "https://images.pluto.tv/channels/65df48ba28730900089f8480/colorLogoPNG.png",
@@ -1558,14 +1064,6 @@
 "cat": "Мультики на английском",
 "logo": "https://images.pluto.tv/channels/663115d923e24f000843b49c/colorLogoPNG.png",
 "url": "https://jmp2.uk/plu-663115d923e24f000843b49c.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "SpongeBob Schwammkopf",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/NIsgNvI.png",
-"url": "https://jmp2.uk/plu-5d00e8adaab96b5635b2a005.m3u8",
 "q": "",
 "p": 1
 },
@@ -1585,61 +1083,6 @@
 "q": ""
 },
 {
-"name": "Super Toons",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/e5fdQZl.png",
-"url": "https://d3bxvshzgfq6in.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8a0c583l9gryw/feed/samsung/streams/SUPERTOONS_EN/master.m3u8?token=737aa2c3f17862a448f403cd2ac2b5ef1a0c413e1cf080a13a19cea99119221f",
-"q": ""
-},
-{
-"name": "Super! iCarly",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/IWcQfF2.png",
-"url": "https://jmp2.uk/plu-609401db8cf51c00084b592e.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Super! Pop",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/2FfREQE.png",
-"url": "https://jmp2.uk/plu-6093f7b5bb49b90007cecaad.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Super! SpongeBob",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/65wxNn4.png",
-"url": "https://jmp2.uk/plu-6093f9281db477000759fce0.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "SvampBob Fyrkant",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/61c0ba0816e2fd00086cb6b1/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-61c0ba0816e2fd00086cb6b1.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "SvampeBob Firkant",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/61c09ac98a80a4000703f992/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-61c09ac98a80a4000703f992.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Teenage Mutant Ninja Turtles",
-"cat": "Мультики на английском",
-"logo": "https://images.pluto.tv/channels/62619405c733e8000732d1fe/colorLogoPNG.png",
-"url": "https://jmp2.uk/plu-62619405c733e8000732d1fe.m3u8",
-"q": "",
-"p": 1
-},
-{
 "name": "Teletubbies",
 "cat": "Мультики на английском",
 "logo": "https://i.imgur.com/J9iWjWL.png",
@@ -1655,14 +1098,6 @@
 "q": ""
 },
 {
-"name": "Tokusato",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/tWpjXtl.png",
-"url": "https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8",
-"q": "",
-"p": 1
-},
-{
 "name": "ToonGoggles",
 "cat": "Мультики на английском",
 "logo": "https://i.imgur.com/JMnxswq.png",
@@ -1670,26 +1105,10 @@
 "q": ""
 },
 {
-"name": "Tortues Ninja TV",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/d2ACbkV.png",
-"url": "https://jmp2.uk/plu-62e9566e27ce19000732ec85.m3u8",
-"q": "",
-"p": 1
-},
-{
 "name": "Totally Turtles",
 "cat": "Мультики на английском",
 "logo": "https://i.imgur.com/1gIpagY.png",
 "url": "https://jmp2.uk/plu-62e95265c9fd030007268fb9.m3u8",
-"q": "",
-"p": 1
-},
-{
-"name": "Turma da Monica",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/nrvPPrW.png",
-"url": "https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8",
 "q": "",
 "p": 1
 },
@@ -1715,19 +1134,19 @@
 "q": ""
 },
 {
-"name": "ZooMoo",
-"cat": "Мультики на английском",
-"logo": "https://i.imgur.com/ciTJrnl.png",
-"url": "https://amg01553-blueantmediaasi-zoomoonz-samsungnz-rdufn.amagi.tv/playlist/amg01553-blueantmediaasi-zoomoonz-samsungnz/playlist.m3u8",
-"q": ""
-},
-{
 "name": "4Y",
 "cat": "Кино",
 "logo": "https://static.wikia.nocookie.net/logopedia/images/f/f5/4Y_2025.svg",
 "url": "https://allinonereborn2.online/xc/index.php?id=293545",
 "q": "",
 "p": 1
+},
+{
+"name": "ANTENNA Корейское кино",
+"cat": "Кино",
+"logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/koreyskoe/picon.png",
+"url": "https://live.antenna-tv.com/koreyskoe/index.m3u8",
+"q": ""
 },
 {
 "name": "ANTENNA Нуар",
@@ -1808,6 +1227,14 @@
 "q": "576"
 },
 {
+"name": "Индийское кино",
+"cat": "Кино",
+"logo": "https://i.imgur.com/LL8GyCh.png",
+"url": "http://188.113.190.12/329/index.m3u8",
+"q": "576",
+"p": 1
+},
+{
 "name": "Кино 1",
 "cat": "Кино",
 "logo": "https://i.imgur.com/zsCPLs4.png",
@@ -1844,8 +1271,7 @@
 "cat": "Кино",
 "logo": "https://i.imgur.com/xyztpBf.png",
 "url": "https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8",
-"q": "1080",
-"p": 1
+"q": "1080"
 },
 {
 "name": "Наше новое кино",
@@ -1968,6 +1394,14 @@
 "cat": "Сериалы",
 "logo": "https://i.imgur.com/QdVa8tl.png",
 "url": "https://cdn.ntv.ru/th_serial/playlist.m3u8",
+"q": "576",
+"p": 1
+},
+{
+"name": "НТВ-Хит",
+"cat": "Сериалы",
+"logo": "https://i.imgur.com/FfKBvz5.png",
+"url": "http://178.134.1.158:8081/ntvhit/index.m3u8",
 "q": "576",
 "p": 1
 },
@@ -2136,6 +1570,13 @@
 "q": ""
 },
 {
+"name": "Спортивный",
+"cat": "Спорт",
+"logo": "https://i.imgur.com/ujS6mMo.png",
+"url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
+"q": "1080"
+},
+{
 "name": "BRIDGE",
 "cat": "Музыка",
 "logo": "https://i.imgur.com/qYObfrG.png",
@@ -2277,14 +1718,6 @@
 "p": 1
 },
 {
-"name": ".red HD",
-"cat": "Развлечения",
-"logo": "https://i.imgur.com/GET9Qut.png",
-"url": "http://178.134.1.158:8081/red/index.m3u8",
-"q": "1080",
-"p": 1
-},
-{
 "name": "8 канал",
 "cat": "Развлечения",
 "logo": "https://i.imgur.com/nUSx1jF.png",
@@ -2297,8 +1730,7 @@
 "cat": "Развлечения",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a2/ETV%2B_logo.png",
 "url": "https://sb.err.ee/live/etvpluss.m3u8",
-"q": "720",
-"p": 1
+"q": "720"
 },
 {
 "name": "OTV (Estonia)",
@@ -2600,7 +2032,8 @@
 "cat": "Магазины",
 "logo": "https://i.imgur.com/qU9ohQu.png",
 "url": "https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8",
-"q": "1080"
+"q": "1080",
+"p": 1
 },
 {
 "name": "Magnat",
@@ -2754,7 +2187,8 @@
 "cat": "Разное",
 "logo": "https://i.imgur.com/jumkRvc.png",
 "url": "https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8",
-"q": "1080"
+"q": "1080",
+"p": 1
 },
 {
 "name": "Дача",
@@ -2777,6 +2211,14 @@
 "logo": "https://i.imgur.com/RoYd5pz.png",
 "url": "http://185.57.68.33/40/index.m3u8",
 "q": "576",
+"p": 1
+},
+{
+"name": "Звезда Плюс",
+"cat": "Разное",
+"logo": "https://i.imgur.com/NNmjD9Z.png",
+"url": "http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8",
+"q": "1080",
 "p": 1
 },
 {
@@ -2837,8 +2279,7 @@
 "cat": "Разное",
 "logo": "https://i.imgur.com/KlsnfG9.png",
 "url": "https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8",
-"q": "1080",
-"p": 1
+"q": "1080"
 },
 {
 "name": "Просвещение",

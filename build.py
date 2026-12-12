@@ -126,7 +126,12 @@ def main():
             if c["url"] not in seen:
                 seen.add(c["url"])
                 raw.append(c)
+    langs = {}
+    for f in json.load(urllib.request.urlopen("https://iptv-org.github.io/api/feeds.json", timeout=60)):
+        langs.setdefault(f["channel"], set()).update(f.get("languages") or [])
     for st in json.load(urllib.request.urlopen(STREAMS, timeout=60)):
+        if langs.get(st.get("channel")) != {"eng"}:  # English-only feeds
+            continue
         info = api.get(st.get("channel") or "", {})
         if set(info.get("categories", [])) & {"kids", "animation"} and re.search(LEGIT_FAST, st["url"]) \
                 and st["url"] not in seen and info.get("country") not in ("RU",):
@@ -159,7 +164,8 @@ def main():
             continue
         if c.get("kids_en"):
             cat, name = KIDS_EN, clean_name(c["name"])
-            if re.search(r"PBS Kids \w|ABC Entertains", name):
+            if re.search(r"PBS Kids \w|ABC Entertains|espa[nñ]ol|clasico|classico|latin|spain|españa|infantil|tortues", name, re.I) \
+                    or api.get(c["id"], {}).get("country") not in ("US", "UK", "GB", "CA", "AU", "NZ", "IE"):
                 continue
             key = name.lower()
         if key in names:  # keep one stream per name
