@@ -1,0 +1,1292 @@
+{
+"cats": [
+"Основные",
+"Новости",
+"Мультики",
+"Кино",
+"Сериалы",
+"Спорт",
+"Музыка",
+"Развлечения",
+"Познавательные",
+"Религия",
+"Магазины",
+"Разное"
+],
+"channels": [
+{
+"name": "12 канал",
+"cat": "Основные",
+"logo": "https://i.imgur.com/OA9hm6e.png",
+"url": "https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "360°",
+"cat": "Основные",
+"logo": "https://i.imgur.com/VTJqdoX.png",
+"url": "https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8",
+"q": "1080"
+},
+{
+"name": "8 канал Новосибирск",
+"cat": "Основные",
+"logo": "https://i.imgur.com/eHGETvU.png",
+"url": "https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8",
+"q": ""
+},
+{
+"name": "86",
+"cat": "Основные",
+"logo": "https://i.imgur.com/0dRS4Cb.png",
+"url": "https://sitv.ru/hls/s86.m3u8",
+"q": "1080"
+},
+{
+"name": "Apsua TV",
+"cat": "Основные",
+"logo": "https://i.imgur.com/TJowroY.png",
+"url": "https://gcmx3v3owcj.a.trbcdn.net/livemaster/ba7pu_fgej0zelpw.smil/playlist.m3u8?blstid=null",
+"q": "1080"
+},
+{
+"name": "Jibek Joly HD",
+"cat": "Основные",
+"logo": "https://i.imgur.com/SqyXtgK.png",
+"url": "https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Moldova 1",
+"cat": "Основные",
+"logo": "https://i.imgur.com/ZbQY56v.png",
+"url": "https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5cac7ca/master.m3u8",
+"q": "1080"
+},
+{
+"name": "Moldova 2",
+"cat": "Основные",
+"logo": "https://i.imgur.com/Hv6Nk8A.png",
+"url": "https://v0.trm.md/static/streaming-playlists/hls/d5fafab0-9c37-4746-9e7a-b2d6c0427015/master.m3u8",
+"q": "1080"
+},
+{
+"name": "RTVi US",
+"cat": "Основные",
+"logo": "https://www.einpresswire.com/image/large/960869/logo-rtvi-us.png#676x536",
+"url": "https://amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Silk Way",
+"cat": "Основные",
+"logo": "https://i.imgur.com/SJNDksF.png",
+"url": "https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8",
+"q": "1080"
+},
+{
+"name": "Simon",
+"cat": "Основные",
+"logo": "https://i.imgur.com/FfYVCJC.png",
+"url": "https://hls.simon.ua/live-HD/live/playlist.m3u8",
+"q": "720"
+},
+{
+"name": "Арктика 24",
+"cat": "Основные",
+"logo": "https://i.imgur.com/kmbdyr6.png",
+"url": "https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8",
+"q": "1080"
+},
+{
+"name": "Афонтово",
+"cat": "Основные",
+"logo": "https://i.imgur.com/StFfPaI.png",
+"url": "https://stream.afontovo.ru/hd.m3u8",
+"q": ""
+},
+{
+"name": "Башкортостан 24",
+"cat": "Основные",
+"logo": "https://i.imgur.com/s34Wtz6.png",
+"url": "https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8",
+"q": "1080"
+},
+{
+"name": "Беларусь 1",
+"cat": "Основные",
+"logo": "https://i.imgur.com/sUD9t5j.png",
+"url": "https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Беларусь 4",
+"cat": "Основные",
+"logo": "https://i.imgur.com/XNkQrMr.png",
+"url": "https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Белгород 24",
+"cat": "Основные",
+"logo": "https://i.imgur.com/EEirvyx.png",
+"url": "https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8",
+"q": "1080"
+},
+{
+"name": "Восток 24",
+"cat": "Основные",
+"logo": "https://i.imgur.com/YEXDsMn.png",
+"url": "https://live-gtrk.smotrim.ru/vgtrk/vladivostok/vostok24-hd/index.m3u8",
+"q": "1080"
+},
+{
+"name": "Грозный",
+"cat": "Основные",
+"logo": "https://i.imgur.com/yrN0Vl6.png",
+"url": "https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8",
+"q": "720"
+},
+{
+"name": "Евразия",
+"cat": "Основные",
+"logo": "https://i.imgur.com/4JUHIVS.png",
+"url": "https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8",
+"q": "720"
+},
+{
+"name": "За! ТВ",
+"cat": "Основные",
+"logo": "https://i.imgur.com/pVPTl8J.png",
+"url": "https://streaming.televizor-24-tochka.ru/live/25.m3u8",
+"q": "576"
+},
+{
+"name": "Запад 24",
+"cat": "Основные",
+"logo": "https://i.imgur.com/HerCP0u.png",
+"url": "https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8",
+"q": "1080"
+},
+{
+"name": "Звезда",
+"cat": "Основные",
+"logo": "https://i.imgur.com/4PAcpfM.png",
+"url": "https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Ингушетия",
+"cat": "Основные",
+"logo": "https://i.imgur.com/Fw2Hkk4.png",
+"url": "https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Истоки",
+"cat": "Основные",
+"logo": "https://istoki.tv/local/templates/istoki_new/img/logo.png",
+"url": "https://istoki.tv/live/stream1/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Кавказ 24",
+"cat": "Основные",
+"logo": "https://i.imgur.com/DyJw1Pi.png",
+"url": "https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8",
+"q": "576"
+},
+{
+"name": "Конгресс ТВ",
+"cat": "Основные",
+"logo": "https://tvcongress.ru/bitrix/templates/mbntheme/img/logo_tvc.svg",
+"url": "https://live-3.otcnet.ru/congresstv/index.m3u8",
+"q": "1080"
+},
+{
+"name": "Кубань 24",
+"cat": "Основные",
+"logo": "https://i.imgur.com/atzrXcz.png",
+"url": "https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8",
+"q": ""
+},
+{
+"name": "Курай-ТВ",
+"cat": "Основные",
+"logo": "https://i.imgur.com/hZXBD9F.png",
+"url": "https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8",
+"q": "576"
+},
+{
+"name": "Луганск 24",
+"cat": "Основные",
+"logo": "https://i.imgur.com/AihoVc0.png",
+"url": "https://streaming.televizor-24-tochka.ru/live/29.m3u8",
+"q": "576"
+},
+{
+"name": "Москва 24",
+"cat": "Основные",
+"logo": "https://i.imgur.com/gXbUMVy.png",
+"url": "https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58",
+"q": "1080"
+},
+{
+"name": "Москва. Доверие",
+"cat": "Основные",
+"logo": "https://i.imgur.com/QDqDQzt.png",
+"url": "https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8",
+"q": "576"
+},
+{
+"name": "НВК Саха",
+"cat": "Основные",
+"logo": "https://i.imgur.com/LwXNUhf.png",
+"url": "https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Нижний Новгород 24",
+"cat": "Основные",
+"logo": "https://i.imgur.com/ZWgPVIC.png",
+"url": "https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8",
+"q": "1080"
+},
+{
+"name": "Ника TV",
+"cat": "Основные",
+"logo": "https://i.imgur.com/dccsFAu.png",
+"url": "https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8",
+"q": "576"
+},
+{
+"name": "Новгородское областное телевидение",
+"cat": "Основные",
+"logo": "https://i.imgur.com/2JspHVY.png",
+"url": "https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8",
+"q": ""
+},
+{
+"name": "НТК 21",
+"cat": "Основные",
+"logo": "https://i.imgur.com/W9s1flH.png",
+"url": "https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8",
+"q": ""
+},
+{
+"name": "НТМ",
+"cat": "Основные",
+"logo": "https://i.imgur.com/AH50pGT.png",
+"url": "https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8",
+"q": "720"
+},
+{
+"name": "НТС",
+"cat": "Основные",
+"logo": "https://i.imgur.com/skkDR7q.png",
+"url": "https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Первый канал",
+"cat": "Основные",
+"logo": "https://i.imgur.com/RUSX0rX.png",
+"url": "https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8",
+"q": "1080"
+},
+{
+"name": "Первый Крымский",
+"cat": "Основные",
+"logo": "https://i.imgur.com/i6hg7QG.png",
+"url": "https://live1.1tvcrimea.ru/1tvcrimea.m3u8",
+"q": "720"
+},
+{
+"name": "Пятый International",
+"cat": "Основные",
+"logo": "https://i.imgur.com/8VKc2Ya.png",
+"url": "https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8",
+"q": ""
+},
+{
+"name": "Радио 1",
+"cat": "Основные",
+"logo": "https://radiopotok.ru/f/station/512/1812.png",
+"url": "https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8",
+"q": "720"
+},
+{
+"name": "Радио Мир",
+"cat": "Основные",
+"logo": "https://pbs.twimg.com/profile_images/1902997619724480512/jY6I1qIH_400x400.jpg",
+"url": "https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8",
+"q": "720"
+},
+{
+"name": "Радио России",
+"cat": "Основные",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Radio_Rossii_logo.svg/1920px-Radio_Rossii_logo.svg.png",
+"url": "https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8",
+"q": "720"
+},
+{
+"name": "Рика ТВ",
+"cat": "Основные",
+"logo": "https://i.imgur.com/KJHWZ3B.png",
+"url": "https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8",
+"q": "480"
+},
+{
+"name": "Россия-1",
+"cat": "Основные",
+"logo": "https://i.imgur.com/Osd2JHL.png",
+"url": "https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8",
+"q": "1080"
+},
+{
+"name": "РТР-Планета",
+"cat": "Основные",
+"logo": "https://i.imgur.com/0YEahxs.png",
+"url": "https://stream.smotrim.ru/hls/planeta_rtr_sng/playlist.m3u8?entity=channel&id=512&sign=2abaa592de074d65809a10b6bacc4410",
+"q": "720"
+},
+{
+"name": "Самара 24",
+"cat": "Основные",
+"logo": "https://i.imgur.com/YUe3Dwd.png",
+"url": "https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8",
+"q": "1080"
+},
+{
+"name": "Сибирь 24",
+"cat": "Основные",
+"logo": "https://i.imgur.com/jgwQPl0.png",
+"url": "https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/sibir24-hd/index.m3u8",
+"q": "1080"
+},
+{
+"name": "Сити Эдем TV",
+"cat": "Основные",
+"logo": "https://i.imgur.com/X9kACKi.png",
+"url": "https://cityeden.catcast.tv/content/34246/index.m3u8",
+"q": ""
+},
+{
+"name": "Союзный",
+"cat": "Основные",
+"logo": "https://www.mtis.by/upload/medialibrary/717/v07nk6rmf6m1mno8ujhbkcg8nstkfjgv/Slide%2016_9%20-%2050.png",
+"url": "https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8",
+"q": "576"
+},
+{
+"name": "СТБ",
+"cat": "Основные",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg.png",
+"url": "https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8",
+"q": "720"
+},
+{
+"name": "Таврия",
+"cat": "Основные",
+"logo": "https://i.imgur.com/gqung6i.png",
+"url": "https://streaming.televizor-24-tochka.ru/live/24.m3u8",
+"q": "576"
+},
+{
+"name": "Телеканал Краснодар",
+"cat": "Основные",
+"logo": "https://i.imgur.com/YVtutzp.png",
+"url": "https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Урал 24",
+"cat": "Основные",
+"logo": "https://i.imgur.com/eoI4KuB.png",
+"url": "https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8",
+"q": "1080"
+},
+{
+"name": "Чорноморська телерадіокомпанія",
+"cat": "Основные",
+"logo": "https://i.imgur.com/D8YJzHV.png",
+"url": "https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8",
+"q": ""
+},
+{
+"name": "Інтер+",
+"cat": "Основные",
+"logo": "https://i.imgur.com/Y392Hh4.png",
+"url": "https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8",
+"q": ""
+},
+{
+"name": "360° Новости",
+"cat": "Новости",
+"logo": "https://i.imgur.com/YXDeX8q.png",
+"url": "https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8",
+"q": "1080"
+},
+{
+"name": "9 канал",
+"cat": "Новости",
+"logo": "https://i.imgur.com/pttM3KQ.png",
+"url": "https://contact.gostreaming.tv/Con-11/index.m3u8",
+"q": "1080"
+},
+{
+"name": "CGTN Pусский",
+"cat": "Новости",
+"logo": "https://i.imgur.com/nDWkCmL.png",
+"url": "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "DW Russian",
+"cat": "Новости",
+"logo": "https://i.imgur.com/8MRNFb9.png",
+"url": "https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8",
+"q": "1080"
+},
+{
+"name": "Euronews по-русски",
+"cat": "Новости",
+"logo": "https://i.imgur.com/8t9mdg9.png",
+"url": "https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8",
+"q": "720"
+},
+{
+"name": "FREEДOM",
+"cat": "Новости",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/FreeDOMUAlogo.svg/960px-FreeDOMUAlogo.svg.png",
+"url": "https://dash4.antik.sk/live/test_uatv/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Астрахань 24",
+"cat": "Новости",
+"logo": "https://i.imgur.com/9WcnjQN.png",
+"url": "https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8",
+"q": "720"
+},
+{
+"name": "Беларусь 24",
+"cat": "Новости",
+"logo": "https://i.imgur.com/BP7tY6F.png",
+"url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Верховна Рада України",
+"cat": "Новости",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Rada_TV_%282021%29.svg/960px-Rada_TV_%282021%29.svg.png",
+"url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8",
+"q": "720"
+},
+{
+"name": "Вести FM",
+"cat": "Новости",
+"logo": "https://i.imgur.com/ZBHqSZj.png",
+"url": "https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8",
+"q": "720"
+},
+{
+"name": "Говорит Москва",
+"cat": "Новости",
+"logo": "https://i.imgur.com/z2mxf3E.png",
+"url": "https://video.govoritmoskva.ru/rufm/index.m3u8",
+"q": "720"
+},
+{
+"name": "Крым 24",
+"cat": "Новости",
+"logo": "https://i.imgur.com/k4C0uvp.png",
+"url": "https://streaming.televizor-24-tochka.ru/live/28.m3u8",
+"q": "576"
+},
+{
+"name": "Миллет",
+"cat": "Новости",
+"logo": "https://i.imgur.com/hUjLRLy.png",
+"url": "https://live1.1tvcrimea.ru/milletlive.m3u8",
+"q": "720"
+},
+{
+"name": "Настоящее Время",
+"cat": "Новости",
+"logo": "https://i.imgur.com/hKo8ApU.png",
+"url": "https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8",
+"q": "1080"
+},
+{
+"name": "Первый информационный",
+"cat": "Новости",
+"logo": "https://i.imgur.com/eIiXRAI.png",
+"url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Первый Республиканский",
+"cat": "Новости",
+"logo": "https://i.imgur.com/ti4OMBv.png",
+"url": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
+"q": "576"
+},
+{
+"name": "Про Бизнес",
+"cat": "Новости",
+"logo": "https://i.imgur.com/1u8KvTD.png",
+"url": "https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8",
+"q": "720"
+},
+{
+"name": "Россия-24",
+"cat": "Новости",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png",
+"url": "https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8",
+"q": "1080"
+},
+{
+"name": "ANTENNA Детское кино",
+"cat": "Мультики",
+"logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png",
+"url": "https://live.antenna-tv.com/detskoe/index.m3u8",
+"q": ""
+},
+{
+"name": "BabyFirst",
+"cat": "Мультики",
+"logo": "https://i.imgur.com/WxLHBwu.png",
+"url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8",
+"q": "720"
+},
+{
+"name": "Карусель",
+"cat": "Мультики",
+"logo": "https://i.imgur.com/4wmnx1W.png",
+"url": "https://stream.russian-tv.com/stream?channel=karusel",
+"q": "1080"
+},
+{
+"name": "Смотрим 100% Детское",
+"cat": "Мультики",
+"logo": "https://i.imgur.com/1hsNeTa.png",
+"url": "https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8",
+"q": "1080"
+},
+{
+"name": "Тамыр",
+"cat": "Мультики",
+"logo": "https://i.imgur.com/Ia3acCB.png",
+"url": "https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8",
+"q": "576"
+},
+{
+"name": "ANTENNA Детективы",
+"cat": "Кино",
+"logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png",
+"url": "https://live.antenna-tv.com/detektivy/index.m3u8",
+"q": ""
+},
+{
+"name": "Bollywood HD Russia",
+"cat": "Кино",
+"logo": "https://i.imgur.com/scDKOLS.png",
+"url": "https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8",
+"q": "576"
+},
+{
+"name": "FilmUADrama",
+"cat": "Кино",
+"logo": "https://i.imgur.com/Hnwsh5d.png",
+"url": "https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8",
+"q": ""
+},
+{
+"name": "Novosilky TV",
+"cat": "Кино",
+"logo": "https://i.postimg.cc/13kpSHfR/91d432dd-b9c5-40de-a711-7e8c7349abae.jpg",
+"url": "https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8",
+"q": "720"
+},
+{
+"name": "Patefona TV",
+"cat": "Кино",
+"logo": "https://patefona.com/img/icon-512.png",
+"url": "https://tv.patefona.com/tv/live.m3u8",
+"q": "720"
+},
+{
+"name": "Star Cinema",
+"cat": "Кино",
+"logo": "https://i.imgur.com/5sis895.png",
+"url": "https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8",
+"q": ""
+},
+{
+"name": "Star Family",
+"cat": "Кино",
+"logo": "https://i.imgur.com/eGuGHnZ.png",
+"url": "https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Дорама",
+"cat": "Кино",
+"logo": "https://i.imgur.com/ZH5LuXU.png",
+"url": "https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv",
+"q": "576"
+},
+{
+"name": "Киносерия",
+"cat": "Кино",
+"logo": "https://i.imgur.com/iao7zLZ.png",
+"url": "https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv",
+"q": "576"
+},
+{
+"name": "Сити Эдем КиноАзия",
+"cat": "Кино",
+"logo": "https://i.imgur.com/gaket4B.png",
+"url": "https://cityeden.catcast.tv/content/34393/index.m3u8",
+"q": ""
+},
+{
+"name": "Сити Эдем КиноАрт",
+"cat": "Кино",
+"logo": "https://i.imgur.com/67CWCtz.png",
+"url": "https://cityeden.catcast.tv/content/38398/index.m3u8",
+"q": ""
+},
+{
+"name": "Сити Эдем КиноДетектив",
+"cat": "Кино",
+"logo": "https://i.imgur.com/9rKHwBV.png",
+"url": "https://cityeden.catcast.tv/content/41327/index.m3u8",
+"q": ""
+},
+{
+"name": "Сити Эдем КиноДрама",
+"cat": "Кино",
+"logo": "https://i.imgur.com/29ddffh.png",
+"url": "https://cityeden.catcast.tv/content/45269/index.m3u8",
+"q": ""
+},
+{
+"name": "Сити Эдем КиноКлассика",
+"cat": "Кино",
+"logo": "https://i.imgur.com/0qGCS1S.png",
+"url": "https://cityeden.catcast.tv/content/34185/index.m3u8",
+"q": ""
+},
+{
+"name": "Сити Эдем КиноКомедия",
+"cat": "Кино",
+"logo": "https://i.imgur.com/Aga2XVA.png",
+"url": "https://cityeden.catcast.tv/content/41331/index.m3u8",
+"q": ""
+},
+{
+"name": "Сити Эдем КиноМистика",
+"cat": "Кино",
+"logo": "https://i.imgur.com/s1Pid0K.png",
+"url": "https://cityeden.catcast.tv/content/40783/index.m3u8",
+"q": ""
+},
+{
+"name": "Сити Эдем КиноФантастика",
+"cat": "Кино",
+"logo": "https://i.imgur.com/I64FeIO.png",
+"url": "https://cityeden.catcast.tv/content/45268/index.m3u8",
+"q": ""
+},
+{
+"name": "Сити Эдем КиноЭкшен",
+"cat": "Кино",
+"logo": "https://i.imgur.com/uuzuvD0.png",
+"url": "https://cityeden.catcast.tv/content/41333/index.m3u8",
+"q": ""
+},
+{
+"name": "Смотрим 100% Горького",
+"cat": "Кино",
+"logo": "https://cdn.smotrim.ru/photobank/prod/large/156/126/56.jpg",
+"url": "https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8",
+"q": "1080"
+},
+{
+"name": "Смотрим 100% Классика",
+"cat": "Кино",
+"logo": "https://i.imgur.com/aASNpKq.png",
+"url": "https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8",
+"q": "1080"
+},
+{
+"name": "Хорошее кино",
+"cat": "Кино",
+"logo": "https://i.imgur.com/ZbOqfy4.png",
+"url": "https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8",
+"q": "720"
+},
+{
+"name": "Сити Эдем ТелеНовелла",
+"cat": "Сериалы",
+"logo": "https://i.imgur.com/mT5liTh.png",
+"url": "https://cityeden.catcast.tv/content/46209/index.m3u8",
+"q": ""
+},
+{
+"name": "Смотрим 100% Любовь",
+"cat": "Сериалы",
+"logo": "https://i.imgur.com/4EFh0nu.png",
+"url": "https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8",
+"q": "1080"
+},
+{
+"name": "Смотрим 100% Мужское",
+"cat": "Сериалы",
+"logo": "https://i.imgur.com/UY3fjYU.png",
+"url": "https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8",
+"q": "1080"
+},
+{
+"name": "Смотрим Честный Детектив",
+"cat": "Сериалы",
+"logo": "https://cdn-st3.smotrim.ru/vh/pictures/svg/444/241/8.svg",
+"url": "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Chasse & Peche",
+"cat": "Спорт",
+"logo": "https://i.imgur.com/ZIS2ZQ1.png",
+"url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8",
+"q": "540"
+},
+{
+"name": "Eurosport 1 Russia",
+"cat": "Спорт",
+"logo": "https://i.imgur.com/olQJgm7.png",
+"url": "https://s7.iptv-24.net/1439/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Eurosport 2 Russia",
+"cat": "Спорт",
+"logo": "https://i.imgur.com/f56dHgR.png",
+"url": "https://s7.iptv-24.net/1452/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "MMA-TV.com",
+"cat": "Спорт",
+"logo": "https://i.imgur.com/QhdxNsB.png",
+"url": "https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Астрахань спорт",
+"cat": "Спорт",
+"logo": "https://i.imgur.com/BKaEtqL.png",
+"url": "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8",
+"q": "720"
+},
+{
+"name": "Беларусь 5",
+"cat": "Спорт",
+"logo": "https://i.imgur.com/NJsRFud.png",
+"url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Сити Эдем АвтоГид",
+"cat": "Спорт",
+"logo": "https://i.imgur.com/qpe8L27.png",
+"url": "https://cityeden.catcast.tv/content/47515/index.m3u8",
+"q": ""
+},
+{
+"name": "Спортивный",
+"cat": "Спорт",
+"logo": "https://i.imgur.com/ujS6mMo.png",
+"url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
+"q": "1080"
+},
+{
+"name": "Hit FM",
+"cat": "Музыка",
+"logo": "https://i.imgur.com/QwqM5j6.png",
+"url": "https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "VIVA Russia",
+"cat": "Музыка",
+"logo": "https://i.imgur.com/OFhQQCD.png",
+"url": "https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Майдан",
+"cat": "Музыка",
+"logo": "https://i.imgur.com/C8CCjZK.png",
+"url": "https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8",
+"q": "720"
+},
+{
+"name": "Муз Союз",
+"cat": "Музыка",
+"logo": "https://i.imgur.com/Puk1Bhx.png",
+"url": "https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8",
+"q": "576"
+},
+{
+"name": "Музыка 1",
+"cat": "Музыка",
+"logo": "https://i.imgur.com/DIKe5vA.png",
+"url": "https://kino-1.catcast.tv/content/37745/index.m3u8",
+"q": ""
+},
+{
+"name": "Музыка Кино",
+"cat": "Музыка",
+"logo": "https://i.imgur.com/2SG0Swa.png",
+"url": "https://kino-1.catcast.tv/content/37739/index.m3u8",
+"q": ""
+},
+{
+"name": "Сити Эдем Play",
+"cat": "Музыка",
+"logo": "https://i.imgur.com/ozEqob9.png",
+"url": "https://cityeden.catcast.tv/content/34100/index.m3u8",
+"q": ""
+},
+{
+"name": "Сити Эдем Бирма Play",
+"cat": "Музыка",
+"logo": "https://i.imgur.com/38Q5L5W.png",
+"url": "https://cityeden.catcast.tv/content/34364/index.m3u8",
+"q": ""
+},
+{
+"name": "Сити Эдем Классическая Музыка",
+"cat": "Музыка",
+"logo": "https://i.imgur.com/l7BE8l6.png",
+"url": "https://cityeden.catcast.tv/content/47400/index.m3u8",
+"q": ""
+},
+{
+"name": "Сити Эдем Сиртаки ТВ",
+"cat": "Музыка",
+"logo": "https://i.imgur.com/V3MTfyc.png",
+"url": "https://cityeden.catcast.tv/content/46421/index.m3u8",
+"q": ""
+},
+{
+"name": "Страна FM",
+"cat": "Музыка",
+"logo": "https://i.imgur.com/WsPlKJJ.png",
+"url": "https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8",
+"q": "720"
+},
+{
+"name": "ETV+",
+"cat": "Развлечения",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/a/a2/ETV%2B_logo.png",
+"url": "https://sb.err.ee/live/etvpluss.m3u8",
+"q": "720"
+},
+{
+"name": "Беларусь 2",
+"cat": "Развлечения",
+"logo": "https://i.imgur.com/BpEHpPS.png",
+"url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Беларусь 3",
+"cat": "Развлечения",
+"logo": "https://i.imgur.com/JkcDycn.png",
+"url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Клюква ТВ",
+"cat": "Развлечения",
+"logo": "https://static.kion.ru/tv/channels/images/formats/BLACK_AND_WHITE_40b55fc4ef89aea4a0dff4477f5c14e7.png",
+"url": "https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Министерство идей",
+"cat": "Развлечения",
+"logo": "https://minidey.ru/media/images/minidey_banner.png",
+"url": "https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "ОТВ-Прим",
+"cat": "Развлечения",
+"logo": "https://i.imgur.com/2zd8trG.png",
+"url": "https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8",
+"q": "720"
+},
+{
+"name": "Россия-К",
+"cat": "Развлечения",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png",
+"url": "https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8",
+"q": "1080"
+},
+{
+"name": "Смотрим 100% к 1",
+"cat": "Развлечения",
+"logo": "https://cdn.smotrim.ru/photobank/prod/large/156/263/96.jpg",
+"url": "https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8",
+"q": "1080"
+},
+{
+"name": "Смотрим 100% Праздник",
+"cat": "Развлечения",
+"logo": "https://i.imgur.com/NEcqFse.png",
+"url": "https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8",
+"q": "1080"
+},
+{
+"name": "Смотрим 100% Ток-шоу",
+"cat": "Развлечения",
+"logo": "https://cdn.smotrim.ru/photobank/prod/large/156/431/82.jpg",
+"url": "https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8",
+"q": "1080"
+},
+{
+"name": "MyZen TV",
+"cat": "Познавательные",
+"logo": "https://i.imgur.com/fIi8o0C.png",
+"url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8",
+"q": "720"
+},
+{
+"name": "RTД",
+"cat": "Познавательные",
+"logo": "https://i.imgur.com/aeu5zIC.png",
+"url": "https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "The Explorers",
+"cat": "Познавательные",
+"logo": "https://www.oreol.tv/img/news/Logo_The_Explorers_Bleu.png",
+"url": "https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8",
+"q": "1080"
+},
+{
+"name": "Кулинар HD",
+"cat": "Познавательные",
+"logo": "https://smotret.tv/images/kulinar-tv.webp",
+"url": "https://api.alpaca.t62a.com/hls/9110/stream0.m3u8",
+"q": "576"
+},
+{
+"name": "Открытый мир. Здоровье",
+"cat": "Познавательные",
+"logo": "https://i.imgur.com/7orZOJA.png",
+"url": "https://v4.proofix.ru/0mir/index.m3u8",
+"q": "576"
+},
+{
+"name": "Сити Эдем КиноДок",
+"cat": "Познавательные",
+"logo": "https://i.imgur.com/itRbMX3.png",
+"url": "https://cityeden.catcast.tv/content/38354/index.m3u8",
+"q": ""
+},
+{
+"name": "Сити Эдем МедЗдрав",
+"cat": "Познавательные",
+"logo": "https://i.imgur.com/BM4E0Kr.png",
+"url": "https://cityeden.catcast.tv/content/47519/index.m3u8",
+"q": ""
+},
+{
+"name": "Сити Эдем Рецепты Гурмана",
+"cat": "Познавательные",
+"logo": "https://i.imgur.com/wR0pvRc.png",
+"url": "https://cityeden.catcast.tv/content/47516/index.m3u8",
+"q": ""
+},
+{
+"name": "Смотрим 100% Факты",
+"cat": "Познавательные",
+"logo": "https://i.imgur.com/dB3cJzO.png",
+"url": "https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8",
+"q": "1080"
+},
+{
+"name": "Angel TV Russian",
+"cat": "Религия",
+"logo": "https://i.imgur.com/qKLEGU7.png",
+"url": "https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all/playlist.m3u8",
+"q": "720"
+},
+{
+"name": "Мана Церковь Онлайн",
+"cat": "Религия",
+"logo": "https://i.imgur.com/PruXLqS.png",
+"url": "https://w2.manasat.com/tserkov-online/smil:tserkov-online.smil/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Надежда",
+"cat": "Религия",
+"logo": "https://i.imgur.com/ah6VnFJ.png",
+"url": "https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8",
+"q": "720"
+},
+{
+"name": "Союз",
+"cat": "Религия",
+"logo": "https://i.imgur.com/w3OewHc.png",
+"url": "https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8",
+"q": "576"
+},
+{
+"name": "ТВ МАНА Русский",
+"cat": "Религия",
+"logo": "https://i.imgur.com/fACHqmY.png",
+"url": "https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Три Ангела",
+"cat": "Религия",
+"logo": "https://i.imgur.com/4fhBbam.png",
+"url": "https://hls.tv.3angels.ru/stream.m3u8",
+"q": "720"
+},
+{
+"name": "Хузур ТВ",
+"cat": "Религия",
+"logo": "https://i.imgur.com/Abg1fct.png",
+"url": "https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Leomax 24",
+"cat": "Магазины",
+"logo": "https://i.imgur.com/qU9ohQu.png",
+"url": "https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Magnat",
+"cat": "Магазины",
+"logo": "https://i.imgur.com/r485aZL.png",
+"url": "https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8",
+"q": "1080"
+},
+{
+"name": "Shopping Live",
+"cat": "Магазины",
+"logo": "https://i.imgur.com/EMmGnjV.png",
+"url": "https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8",
+"q": "720"
+},
+{
+"name": "Витрина ТВ",
+"cat": "Магазины",
+"logo": "https://i.imgur.com/lzQsVfn.png",
+"url": "https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8",
+"q": "720"
+},
+{
+"name": "Мой мир",
+"cat": "Магазины",
+"logo": "https://www.cableman.ru/sites/default/files/MM-TV_logo-1%5B1509%5D.png",
+"url": "https://moymir.ru/hls/onair.m3u8",
+"q": "720"
+},
+{
+"name": "Ювелирочка",
+"cat": "Магазины",
+"logo": "https://i.imgur.com/IcWtXCZ.png",
+"url": "https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8",
+"q": "576"
+},
+{
+"name": "Astrahan.Ru TV",
+"cat": "Разное",
+"logo": "https://i.imgur.com/w4ys6zm.png",
+"url": "https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8",
+"q": "480"
+},
+{
+"name": "RAZ 3 International",
+"cat": "Разное",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Raz_3_%282026%29.png",
+"url": "https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8",
+"q": ""
+},
+{
+"name": "TDK 42",
+"cat": "Разное",
+"logo": "https://i.imgur.com/iVhdcS7.png",
+"url": "https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8",
+"q": "720"
+},
+{
+"name": "Univer TV",
+"cat": "Разное",
+"logo": "https://i.imgur.com/r3u0mxr.png",
+"url": "https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Архыз 24",
+"cat": "Разное",
+"logo": "https://i.imgur.com/blAtdkJ.png",
+"url": "https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Витебск",
+"cat": "Разное",
+"logo": "https://i.imgur.com/qr26qQn.png",
+"url": "https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8",
+"q": "720"
+},
+{
+"name": "Вместе-РФ",
+"cat": "Разное",
+"logo": "https://i.imgur.com/KI1qZNc.png",
+"url": "https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Волгоград 24",
+"cat": "Разное",
+"logo": "https://i.imgur.com/gFMnaU5.png",
+"url": "https://live-gtrk.smotrim.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8",
+"q": "1080"
+},
+{
+"name": "Дагестан",
+"cat": "Разное",
+"logo": "https://i.imgur.com/jumkRvc.png",
+"url": "https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Дача",
+"cat": "Разное",
+"logo": "https://i.imgur.com/xq6p9BZ.png",
+"url": "https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "НСТ",
+"cat": "Разное",
+"logo": "https://i.imgur.com/uv2yxa5.png",
+"url": "https://vod.tuva.ru/nst/index.m3u8",
+"q": "576"
+},
+{
+"name": "НТВ Следствие вели",
+"cat": "Разное",
+"logo": "https://image.tmdb.org/t/p/original/qGCnptpQ9slUAoZ7e5y1Dk4TtjJ.png",
+"url": "https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8",
+"q": "1080"
+},
+{
+"name": "Прима",
+"cat": "Разное",
+"logo": "https://i.imgur.com/33XGMch.png",
+"url": "https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8",
+"q": "1080"
+},
+{
+"name": "Продвижение",
+"cat": "Разное",
+"logo": "https://i.imgur.com/KlsnfG9.png",
+"url": "https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8",
+"q": "1080"
+},
+{
+"name": "С1",
+"cat": "Разное",
+"logo": "https://i.imgur.com/chNBF5t.png",
+"url": "https://sitv.ru/hls/stv.m3u8",
+"q": "1080"
+},
+{
+"name": "Салям",
+"cat": "Разное",
+"logo": "https://i.imgur.com/FfULLr1.png",
+"url": "https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8",
+"q": "576"
+},
+{
+"name": "Самара-ГИС",
+"cat": "Разное",
+"logo": "https://samaragis.ru/wp-includes/images/logo.png",
+"url": "https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8",
+"q": "1080"
+},
+{
+"name": "Санкт-Петербург",
+"cat": "Разное",
+"logo": "https://i.imgur.com/9At4oG7.png",
+"url": "https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8",
+"q": "720"
+},
+{
+"name": "Своё ТВ",
+"cat": "Разное",
+"logo": "https://i.imgur.com/3cP2fmX.png",
+"url": "https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Север",
+"cat": "Разное",
+"logo": "https://i.imgur.com/sTOQLYl.png",
+"url": "https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8",
+"q": "1080"
+},
+{
+"name": "Сургут 24",
+"cat": "Разное",
+"logo": "https://i.imgur.com/OxvqXMt.png",
+"url": "https://sitv.ru/vgtrk/stv.m3u8",
+"q": ""
+},
+{
+"name": "ТВК",
+"cat": "Разное",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/e/e7/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%8F%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%A2%D0%92%D0%9A_%282015%29.png",
+"url": "https://air.tvk6.ru/tvk24/playlist.m3u8",
+"q": "576"
+},
+{
+"name": "Телплюс",
+"cat": "Разное",
+"logo": "https://i.imgur.com/1zbcZ3p.png",
+"url": "https://streaming.astrakhan.ru/telplushd/playlist.m3u8",
+"q": "360"
+},
+{
+"name": "ТНВ-Татарстан",
+"cat": "Разное",
+"logo": "https://i.imgur.com/58u9TQT.png",
+"url": "https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8",
+"q": "720"
+},
+{
+"name": "Югра-ТВ",
+"cat": "Разное",
+"logo": "https://i.imgur.com/561FRwI.png",
+"url": "https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8",
+"q": "1080"
+}
+]
+}

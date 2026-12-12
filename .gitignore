@@ -1,0 +1,4 @@
+server.log
+*.command
+__pycache__/
+channels.new.json

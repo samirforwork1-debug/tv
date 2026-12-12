@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ТВ</title>
+<meta name="theme-color" content="#0e0f12">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ТВ">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<style>
+:root{--bg:#0e0f12;--panel:#16181d;--line:#24272e;--text:#eceef2;--mute:#8b909a;--acc:#4f8cff;--fav:#f5b83d}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{color-scheme:dark}
+html,body{height:100%;background:var(--bg);color:var(--text);font:15px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,Segoe UI,sans-serif;overscroll-behavior:none}
+button,input{font:inherit;color:inherit}
+.app{display:grid;grid-template-columns:380px 1fr;height:100vh;height:100dvh}
+aside{display:flex;flex-direction:column;border-right:1px solid var(--line);background:var(--panel);min-height:0}
+.top{padding:16px 16px 10px;display:flex;flex-direction:column;gap:10px}
+.brand{font-weight:700;font-size:17px;text-align:center}
+.search{height:40px;width:100%;padding:0 14px;background:var(--bg);border:1px solid var(--line);border-radius:12px;outline:none;font-size:16px}
+.search:focus{border-color:var(--acc)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 16px 12px;scrollbar-width:none;border-bottom:1px solid var(--line)}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;height:34px;padding:0 14px;border-radius:17px;border:1px solid var(--line);background:var(--bg);color:var(--mute);cursor:pointer;white-space:nowrap}
+.chip.on{background:var(--text);border-color:var(--text);color:var(--bg)}
+.chip small{opacity:.6;margin-left:4px}
+.list{flex:1;overflow-y:auto;padding:6px 8px calc(8px + env(safe-area-inset-bottom));-webkit-overflow-scrolling:touch}
+.sec{font-size:12px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.04em;padding:14px 8px 6px}
+.ch{display:grid;grid-template-columns:44px 1fr 40px;align-items:center;gap:12px;padding:8px;border-radius:12px;cursor:pointer}
+@media (hover:hover){.ch:hover{background:#1d2027}}
+.ch.on{background:#1f2a44}
+.logo{width:44px;height:44px;border-radius:10px;background:#0b0c0f;display:grid;place-items:center;overflow:hidden;font-size:13px;font-weight:700;color:var(--mute)}
+.logo img{width:100%;height:100%;object-fit:contain}
+.name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sub{font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.star{width:40px;height:40px;border:0;background:none;cursor:pointer;color:#3a3e47;font-size:20px;border-radius:10px}
+.star.on{color:var(--fav)}
+.empty{text-align:center;color:var(--mute);padding:40px 24px}
+main{display:flex;flex-direction:column;min-width:0;min-height:0}
+.stage{position:relative;background:#000;flex:1;min-height:0}
+video{position:absolute;inset:0;width:100%;height:100%;background:#000;outline:none}
+.msg{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:var(--mute);padding:20px}
+.msg b{display:block;color:var(--text);font-size:16px;margin-bottom:6px}
+.msg .btn{margin-top:14px}
+.msg.hide{display:none}
+.spin{width:32px;height:32px;border:3px solid #333;border-top-color:var(--acc);border-radius:50%;animation:s 1s linear infinite;margin:0 auto 10px}
+@keyframes s{to{transform:rotate(360deg)}}
+.bar{display:grid;grid-template-columns:44px 1fr 44px 44px;align-items:center;gap:8px;padding:8px 12px;border-top:1px solid var(--line);background:var(--panel)}
+.bar .now{text-align:center;min-width:0}
+.bar .name{font-weight:600}
+.ib{width:44px;height:44px;border:0;background:none;border-radius:12px;cursor:pointer;display:grid;place-items:center;color:var(--text)}
+.ib svg{width:22px;height:22px}
+@media (hover:hover){.ib:hover{background:var(--line)}}
+.btn{height:38px;padding:0 16px;border:1px solid var(--line);background:var(--bg);border-radius:12px;cursor:pointer}
+@media (max-width:800px){
+  .app{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+  main{order:-1;padding-top:env(safe-area-inset-top);background:#000}
+  .stage{flex:none;aspect-ratio:16/9}
+  aside{border-right:0;min-height:0}
+  .top{padding:12px 16px 10px}
+  .brand{display:none}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside>
+    <div class="top">
+      <div class="brand">ТВ</div>
+      <input id="q" class="search" type="search" placeholder="Поиск канала" autocomplete="off">
+    </div>
+    <div class="chips" id="chips"></div>
+    <div class="list" id="list"></div>
+  </aside>
+  <main>
+    <div class="stage">
+      <video id="v" controls playsinline autoplay></video>
+      <div class="msg" id="msg"><div><b>Выберите канал</b>Список ниже, по категориям</div></div>
+    </div>
+    <div class="bar">
+      <button class="ib" id="prev" aria-label="Предыдущий канал"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <div class="now"><div class="name" id="nowName">Ничего не играет</div><div class="sub" id="nowSub">&nbsp;</div></div>
+      <button class="ib" id="next" aria-label="Следующий канал"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></button>
+      <button class="ib" id="fs" aria-label="На весь экран"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+    </div>
+  </main>
+</div>
+
+<script src="vendor/hls.min.js"></script>
+<script>
+const $ = s => document.querySelector(s);
+const store = {
+  get(k, d){ try{ const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+};
+const FAV = 'Избранное', ALL = 'Все';
+let channels = [], cats = [], view = [], favs = new Set(store.get('favs', [])), cat = store.get('cat', ALL);
+let bad = store.get('bad', {}), current = null, hls = null, timer = null;
+const v = $('#v'), msg = $('#msg');
+const isApple = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) || (/Safari/.test(navigator.userAgent) && !/Chrome|Chromium|Android/.test(navigator.userAgent));
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function setMsg(h){ msg.innerHTML = h ? '<div>' + h + '</div>' : ''; msg.classList.toggle('hide', !h); }
+
+// a channel that failed on this device is hidden for 6 hours
+const isBad = c => bad[c.url] && Date.now() - bad[c.url] < 6 * 3600e3;
+function markBad(c){ bad[c.url] = Date.now(); store.set('bad', bad); }
+
+async function load(){
+  setMsg('<div class="spin"></div>Загружаю каналы');
+  try{
+    const d = await (await fetch('channels.json', {cache: 'no-cache'})).json();
+    channels = d.channels; cats = d.cats;
+  }catch(e){ setMsg('<b>Нет связи</b>Проверьте интернет и откройте снова'); return; }
+  if (cat !== ALL && cat !== FAV && !cats.includes(cat)) cat = ALL;
+  renderChips(); render();
+  const last = channels.find(c => c.url === store.get('last'));
+  if (last) select(last, false); else setMsg('<b>Выберите канал</b>Список ниже, по категориям');
+}
+
+function renderChips(){
+  const n = k => k === ALL ? channels.filter(c => !isBad(c)).length : k === FAV ? channels.filter(c => favs.has(c.url)).length : channels.filter(c => c.cat === k && !isBad(c)).length;
+  const list = [FAV, ALL, ...cats].filter(k => k !== FAV || n(FAV));
+  if (!list.includes(cat)) cat = ALL;
+  $('#chips').innerHTML = list.map(k => `<button class="chip${k === cat ? ' on' : ''}" data-cat="${esc(k)}">${k === FAV ? '★ ' : ''}${esc(k)}<small>${n(k)}</small></button>`).join('');
+  $('#chips .on')?.scrollIntoView({inline: 'center', block: 'nearest'});
+}
+
+function render(){
+  const q = $('#q').value.trim().toLowerCase();
+  view = channels.filter(c => !isBad(c) && (q ? c.name.toLowerCase().includes(q) : cat === ALL || (cat === FAV ? favs.has(c.url) : c.cat === cat)));
+  const list = $('#list');
+  if (!view.length){ list.innerHTML = `<div class="empty">${q ? 'Ничего не найдено' : 'Здесь пусто'}</div>`; return; }
+  let html = '', sec = null;
+  view.forEach((c, i) => {
+    if ((cat === ALL || q) && c.cat !== sec){ sec = c.cat; html += `<div class="sec">${esc(sec)}</div>`; }
+    html += `<div class="ch${current && current.url === c.url ? ' on' : ''}" data-i="${i}">
+      <div class="logo">${c.logo ? `<img src="${esc(c.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : esc(c.name.slice(0, 2))}</div>
+      <div style="min-width:0"><div class="name">${esc(c.name)}</div><div class="sub">${esc(c.cat)}${c.q ? ' · ' + c.q + 'p' : ''}</div></div>
+      <button class="star${favs.has(c.url) ? ' on' : ''}" data-fav="${i}" aria-label="В избранное">★</button></div>`;
+  });
+  list.innerHTML = html;
+}
+
+function select(c, scroll = true){
+  current = c; store.set('last', c.url);
+  $('#nowName').textContent = c.name; $('#nowSub').textContent = c.cat + (c.q ? ' · ' + c.q + 'p' : '');
+  document.title = c.name + ' · ТВ';
+  document.querySelectorAll('.ch.on').forEach(e => e.classList.remove('on'));
+  const el = document.querySelector(`.ch[data-i="${view.indexOf(c)}"]`);
+  if (el){ el.classList.add('on'); if (scroll) el.scrollIntoView({block: 'nearest'}); }
+  clearTimeout(timer);
+  if (hls){ hls.destroy(); hls = null; }
+  setMsg('<div class="spin"></div>Подключаюсь');
+  if (isApple && v.canPlayType('application/vnd.apple.mpegurl')){
+    v.src = c.url; tryPlay();
+  } else if (window.Hls && Hls.isSupported()){
+    v.removeAttribute('src');
+    hls = new Hls({manifestLoadingMaxRetry: 2, levelLoadingMaxRetry: 3, fragLoadingMaxRetry: 4, backBufferLength: 30});
+    hls.on(Hls.Events.MANIFEST_PARSED, tryPlay);
+    hls.on(Hls.Events.ERROR, (_, d) => {
+      if (!d.fatal) return;
+      if (d.type === Hls.ErrorTypes.MEDIA_ERROR) hls.recoverMediaError(); else fail(c);
+    });
+    hls.loadSource(c.url); hls.attachMedia(v);
+  } else { v.src = c.url; tryPlay(); }
+  timer = setTimeout(() => { if (current === c && v.readyState < 2) fail(c); }, 20000);
+}
+
+function tryPlay(){ v.play().catch(() => { v.muted = true; v.play().catch(() => {}); }); }
+
+function fail(c){
+  if (current !== c) return;
+  clearTimeout(timer); if (hls){ hls.destroy(); hls = null; }
+  markBad(c);
+  setMsg('<b>Канал сейчас не работает</b>Я убрал его из списка на 6 часов<br><button class="btn" id="skip">Следующий канал</button>');
+  $('#skip').onclick = () => step(1);
+  render(); renderChips();
+}
+
+function step(d){
+  if (!view.length) return;
+  let i = current ? view.findIndex(c => c.url === current.url) : -1;
+  if (i < 0) i = d > 0 ? -1 : 0;
+  select(view[(i + d + view.length) % view.length]);
+}
+
+['playing', 'canplay'].forEach(ev => v.addEventListener(ev, () => { clearTimeout(timer); setMsg(''); }));
+v.addEventListener('error', () => { if (!hls && current && v.getAttribute('src')) fail(current); });
+
+$('#list').addEventListener('click', e => {
+  const f = e.target.closest('[data-fav]');
+  if (f){
+    const c = view[+f.dataset.fav];
+    favs.has(c.url) ? favs.delete(c.url) : favs.add(c.url);
+    store.set('favs', [...favs]); f.classList.toggle('on', favs.has(c.url)); renderChips();
+    return;
+  }
+  const r = e.target.closest('.ch'); if (r) select(view[+r.dataset.i]);
+});
+$('#chips').addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  cat = b.dataset.cat; store.set('cat', cat); $('#q').value = '';
+  renderChips(); render(); $('#list').scrollTop = 0;
+});
+$('#q').addEventListener('input', render);
+$('#prev').onclick = () => step(-1);
+$('#next').onclick = () => step(1);
+$('#fs').onclick = () => {
+  if (document.fullscreenElement) return document.exitFullscreen();
+  const s = $('.stage');
+  if (s.requestFullscreen) s.requestFullscreen().catch(() => v.webkitEnterFullscreen?.());
+  else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen();
+};
+document.addEventListener('keydown', e => {
+  if (e.target.matches('input')) return;
+  if (e.key === 'ArrowDown'){ e.preventDefault(); step(1); }
+  else if (e.key === 'ArrowUp'){ e.preventDefault(); step(-1); }
+  else if (/^[fFаА]$/.test(e.key)) $('#fs').click();
+});
+
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+load();
+</script>
+</body>
+</html>

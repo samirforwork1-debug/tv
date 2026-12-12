@@ -1,0 +1,137 @@
+#!/usr/bin/env python3
+"""Builds channels.json: only working Russian-language channels, Russian names, categories.
+A channel is kept only if it plays straight in a browser from an https page:
+https manifest + https segments + CORS headers. Run daily by GitHub Actions.
+"""
+import json, re, ssl, sys, urllib.request, urllib.parse
+from concurrent.futures import ThreadPoolExecutor
+
+SOURCES = ["https://iptv-org.github.io/iptv/countries/ru.m3u",
+           "https://iptv-org.github.io/iptv/languages/rus.m3u"]
+API = "https://iptv-org.github.io/api/channels.json"
+UA = "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+ORIGIN = "https://samirforwork1-debug.github.io"
+CTX = ssl.create_default_context()
+
+CATS = [  # (Russian name, iptv-org categories) in display order
+    ("Основные", ["general"]),
+    ("Новости", ["news", "business", "weather", "legislative"]),
+    ("Мультики", ["kids", "animation", "family"]),
+    ("Кино", ["movies", "classic"]),
+    ("Сериалы", ["series"]),
+    ("Спорт", ["sports", "outdoor", "auto"]),
+    ("Музыка", ["music"]),
+    ("Развлечения", ["entertainment", "comedy", "culture"]),
+    ("Познавательные", ["documentary", "education", "science", "travel", "lifestyle", "cooking", "relax"]),
+    ("Религия", ["religious"]),
+    ("Магазины", ["shop"]),
+]
+CAT_OF = {k: name for name, ks in CATS for k in ks}
+GROUP_OF = {"Kids": "Мультики", "Animation": "Мультики", "News": "Новости", "Movies": "Кино", "Series": "Сериалы",
+            "Sports": "Спорт", "Music": "Музыка", "Entertainment": "Развлечения", "General": "Основные",
+            "Documentary": "Познавательные", "Education": "Познавательные", "Religious": "Религия"}
+
+
+def get(url, n=4096, origin=True):
+    h = {"User-Agent": UA}
+    if origin:
+        h["Origin"] = ORIGIN
+    r = urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=8, context=CTX)
+    body = r.read(n)
+    ok_cors = r.headers.get("Access-Control-Allow-Origin") in ("*", ORIGIN)
+    final = r.geturl()
+    r.close()
+    return body, ok_cors, final
+
+
+def first_uri(text, base):
+    for line in text.splitlines():
+        s = line.strip()
+        if s and not s.startswith("#"):
+            return urllib.parse.urljoin(base, s)
+
+
+def playable(url):
+    """True if a browser on an https page can play it with hls.js."""
+    try:
+        if not url.startswith("https://"):
+            return False
+        for _ in range(3):  # master -> media -> segment
+            body, cors, final = get(url, 300_000)
+            if not cors or not final.startswith("https://"):
+                return False
+            text = body.decode("utf-8", "replace")
+            if not text.lstrip().startswith("#EXTM3U"):
+                return len(body) > 1000  # a segment
+            nxt = first_uri(text, final)
+            if not nxt:
+                return False
+            if "#EXT-X-STREAM-INF" not in text:  # media playlist: check one segment
+                body, cors, f2 = get(nxt, 4096)
+                return cors and f2.startswith("https://") and len(body) > 500
+            url = nxt
+        return False
+    except Exception:
+        return False
+
+
+def parse(text):
+    out, meta = [], None
+    for line in text.splitlines():
+        l = line.strip()
+        if l.startswith("#EXTINF"):
+            a = lambda k: (re.search(k + r'="([^"]*)"', l) or [None, ""])[1]
+            meta = {"name": l.rsplit(",", 1)[-1].strip(), "id": a("tvg-id").split("@")[0],
+                    "logo": a("tvg-logo"), "group": a("group-title")}
+        elif l and not l.startswith("#") and meta:
+            meta["url"] = l
+            out.append(meta)
+            meta = None
+    return out
+
+
+def clean_name(n):
+    n = re.sub(r"\s*\[[^\]]*\]", "", n)
+    n = re.sub(r"\s*\((\d{3,4}p|SD|HD)\)", "", n)
+    return n.strip()
+
+
+def main():
+    api = {c["id"]: c for c in json.load(urllib.request.urlopen(API, timeout=60))}
+    raw, seen = [], set()
+    for src in SOURCES:
+        for c in parse(urllib.request.urlopen(src, timeout=60).read().decode()):
+            if c["url"] not in seen:
+                seen.add(c["url"])
+                raw.append(c)
+    print("candidates", len(raw), file=sys.stderr)
+    with ThreadPoolExecutor(64) as ex:
+        ok = list(ex.map(lambda c: playable(c["url"]), raw))
+    chans, names = [], set()
+    for c, good in zip(raw, ok):
+        if not good:
+            continue
+        info = api.get(c["id"], {})
+        if info.get("is_nsfw"):
+            continue
+        ru = next((n for n in info.get("alt_names", []) if re.search("[а-яА-ЯёЁ]", n)), None)
+        name = ru or clean_name(c["name"])
+        quality = (re.search(r"\((\d{3,4})p\)", c["name"]) or [None, ""])[1]
+        cat = next((CAT_OF[k] for k in info.get("categories", []) if k in CAT_OF), None) \
+            or GROUP_OF.get(c["group"].split(";")[0], "Разное")
+        key = name.lower()
+        if key in names:  # keep one stream per name
+            continue
+        names.add(key)
+        chans.append({"name": name, "cat": cat, "logo": c["logo"], "url": c["url"], "q": quality})
+    order = [n for n, _ in CATS] + ["Разное"]
+    chans.sort(key=lambda c: (order.index(c["cat"]), c["name"].lower()))
+    json.dump({"cats": [n for n in order if any(c["cat"] == n for c in chans)], "channels": chans},
+              open(sys.argv[1] if len(sys.argv) > 1 else "channels.json", "w"), ensure_ascii=False, indent=0)
+    print("working", len(chans), file=sys.stderr)
+    from collections import Counter
+    print(Counter(c["cat"] for c in chans), file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()
